@@ -1,0 +1,16 @@
+section{
+    width: 100vw;
+    display: flex;
+    
+}
+#div2 {
+    padding: top;
+    display: flex;
+    margin-left: 100px;
+    background-color: black;
+    height: 10vh;
+    width: 100vw;
+    
+
+    
+}
